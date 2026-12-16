@@ -1,0 +1,182 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fffaf5;
+    color: #3e2723;
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #5d4037;
+    color: #fff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #ffecb3;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(62, 39, 35, 0.7), rgba(62, 39, 35, 0.7)), 
+                url('https://unsplash.com') center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d84315;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    background-color: #bf360c;
+}
+
+/* Menu Section */
+.menu-section {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.menu-section h2, .custom-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #4e342e;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 10px 5px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    padding: 0 15px;
+    font-size: 0.9rem;
+    color: #6d4c41;
+}
+
+.price {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #d84315;
+    font-size: 1.1rem;
+}
+
+/* Custom Cake Section */
+.custom-section {
+    background-color: #fbe9e7;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.custom-section p {
+    margin-bottom: 25px;
+}
+
+.custom-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.custom-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.custom-form select,
+.custom-form input,
+.custom-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #d7ccc8;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+.custom-form button {
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723;
+    color: #d7ccc8;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
